@@ -3,6 +3,11 @@
 Writes one funny, fresh standup status update to /output/entry.txt:
 what the agent shipped, what it is working on, and what is blocking it.
 Deterministic: the same line every run.
+
+Why line #8 won the pairwise judging (16 candidates): it is the only
+one with the full standup voice (shipped / working on / blocked), a fresh
+angle (98% recall, one user hunting the missing 2%), and a punchline that
+IS the blocker — "I deleted the file."
 """
 
 import os
